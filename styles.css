@@ -1376,3 +1376,205 @@ body.dark-mode .site-nav {
 
 
 
+
+/* Chamada do destaque e contato mais compactos */
+.hero h1 .hero-greeting {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--ink);
+  font-size: 0.5em;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.hero h1 .hero-name {
+  display: block;
+  color: var(--blue);
+  font-size: 1em;
+}
+
+.contact-section {
+  padding-block: 30px;
+}
+
+.contact-inner .eyebrow {
+  margin: 0 0 8px;
+}
+
+.contact-inner > div:first-child > p:last-child {
+  margin: 0;
+}
+
+.contact-inner .whatsapp-link {
+  margin-top: 0;
+  padding: 8px 12px;
+}
+
+.brand-logo-frame {
+  width: 48px;
+  height: 48px;
+  display: block;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #16243a;
+  isolation: isolate;
+}
+
+.brand-logo-frame .brand-logo-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  mix-blend-mode: screen;
+  object-fit: cover;
+}
+
+.about-heading-lockup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.about-heading-lockup .eyebrow {
+  margin: 0;
+}
+
+.about-logo-frame {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border-radius: 13px;
+  background: #16243a;
+  isolation: isolate;
+}
+
+.about-logo-frame img {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  mix-blend-mode: screen;
+  object-fit: cover;
+}
+
+.education-block {
+  margin-top: 38px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.education-heading {
+  margin-bottom: 20px;
+}
+
+.education-heading .eyebrow {
+  margin-bottom: 6px;
+}
+
+.education-heading h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.education-group {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.education-group h4 {
+  margin: 0 0 14px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.education-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.education-list li {
+  display: grid;
+  gap: 3px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.education-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.education-list strong {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.education-list span {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 620px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Logo ampliada na seção Sobre */
+.about-heading-lockup {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.about-logo-frame {
+  width: 150px;
+  height: 150px;
+  border-radius: 28px;
+}
+
+@media (max-width: 620px) {
+  .about-logo-frame {
+    width: 112px;
+    height: 112px;
+    border-radius: 22px;
+  }
+}
+
+.about-section .about-logo-frame {
+  display: block;
+  margin-top: 22px;
+}
+
+
+
+.about-section {
+  padding-block: 56px;
+}
+
+@media (max-width: 620px) {
+  .about-section {
+    padding-block: 42px;
+  }
+}
